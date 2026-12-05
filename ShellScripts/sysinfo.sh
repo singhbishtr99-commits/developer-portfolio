@@ -2,8 +2,8 @@
 # Author: YOUR_NAME (Roll No: YOUR_ROLL_NO)
 # Script: sysinfo.sh - prints a formatted system information report
 
-NAME="YOUR_NAME"
-ROLL="YOUR_ROLL_NO"
+NAME="Rahul Singh Bisht"
+ROLL="2601730183"
 
 echo "=============================================="
 echo " System Report | $NAME | Roll No: $ROLL | $(date '+%Y-%m-%d %H:%M:%S')"
